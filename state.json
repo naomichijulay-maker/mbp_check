@@ -161,21 +161,11 @@
     "ssd": "4TB",
     "title": "14インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 Proチップ シルバー"
   },
-  "g1ml5j": {
-    "mem": "24GB",
-    "ssd": "1TB",
-    "title": "14インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ スペースブラック"
-  },
   "g1mlaj": {
     "title": "14インチMacBook Pro 整備済製品 15コアCPUと16コアGPUを搭載したApple M5 Proチップ スペースブラック"
   },
   "g1mlcj": {
     "title": "14インチMacBook Pro 整備済製品 15コアCPUと16コアGPUを搭載したApple M5 Proチップ スペースブラック"
-  },
-  "g1mm3j": {
-    "mem": "48GB",
-    "ssd": "2TB",
-    "title": "14インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ スペースブラック"
   },
   "g1mn5j": {
     "title": "14インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 MaxチップNano textureディスプレイ スペースブラック"
@@ -194,7 +184,13 @@
   "g1mydj": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ シルバー",
   "g1myej": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ シルバー",
   "g1mygj": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ シルバー",
+  "g1mz0j": {
+    "title": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ スペースブラック"
+  },
   "g1n04j": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 Proチップ スペースブラック",
+  "g1n05j": {
+    "title": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ スペースブラック"
+  },
   "g1n09j": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ スペースブラック",
   "g1n10j": "16インチMacBook Pro 整備済製品 18コアCPUと32コアGPUを搭載したApple M5 MaxチップNano textureディスプレイ スペースブラック",
   "g1n12j": "16インチMacBook Pro 整備済製品 18コアCPUと32コアGPUを搭載したApple M5 Maxチップ スペースブラック",
