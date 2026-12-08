@@ -16,7 +16,6 @@
   "ffel4j": {
     "title": "標準 ガラス 傾き 高さ 調整できる スタンド"
   },
-  "fgdp4j": "14インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 Proチップ シルバー",
   "fgdq4j": "14インチMacBook Pro 整備済製品 18コアCPUと32コアGPUを搭載したApple M5 Maxチップ シルバー",
   "fgdt4j": {
     "mem": "24GB",
@@ -63,15 +62,9 @@
   "fhff4j": {
     "title": "macbook neo 整備済製品 apple a18 pro チップ インディゴ"
   },
-  "fhfg4j": {
-    "title": "macbook neo 整備済製品 apple a18 pro チップ touch id インディゴ"
-  },
   "fhfh4j": "macbook neo 整備済製品 apple a18 pro チップ ブラッシュ",
   "fhfj4j": {
     "title": "13インチmacbook neo ブラッシュ"
-  },
-  "fu9e3j": {
-    "title": "Mac mini 整備済製品 10コアCPUと10コアGPUを搭載したApple M4チップギガビットEthernet"
   },
   "fwuu3j": {
     "title": "24インチimac 整備済製品 10コアcpuと10コアgpuを搭載したapple m4チップ ギガビットethernet シルバー"
@@ -101,29 +94,17 @@
   "fx2y3j": "16インチMacBook Pro 整備済製品 14コアCPUと20コアGPUを搭載したApple M4 Proチップ スペースブラック",
   "fx303j": "16インチMacBook Pro 整備済製品 14コアCPUと32コアGPUを搭載したApple M4 Maxチップ スペースブラック",
   "fx313j": "16インチMacBook Pro 整備済製品 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ スペースブラック",
-  "g15s3j": {
-    "title": "refurbished 13 inch macbook air apple m2 chip with 8‑core cpu and 8‑core gpu space gray"
-  },
-  "g15sdj": {
-    "title": "refurbished 13 inch macbook air apple m2 chip with 8‑core cpu and 10‑core gpu space gray"
-  },
   "g15t2j": {
     "title": "refurbished 13 inch macbook air apple m2 chip with 8‑core cpu and 10‑core gpu space gray"
   },
   "g15t3j": {
     "title": "refurbished 13 inch macbook air apple m2 chip with 8‑core cpu and 10‑core gpu space gray"
   },
-  "g15x2j": {
-    "title": "refurbished 13 inch macbook air apple m2 chip with 8‑core cpu and 10‑core gpu silver"
-  },
   "g15x3j": {
     "title": "refurbished 13 inch macbook air apple m2 chip with 8‑core cpu and 10‑core gpu silver"
   },
   "g15x5j": {
     "title": "refurbished 13 inch macbook air apple m2 chip with 8‑core cpu and 10‑core gpu silver"
-  },
-  "g15z2j": {
-    "title": "refurbished 13 inch macbook air apple m2 chip with 8‑core cpu and 10‑core gpu starlight"
   },
   "g15z3j": {
     "title": "refurbished 13 inch macbook air apple m2 chip with 8‑core cpu and 10‑core gpu starlight"
@@ -145,9 +126,6 @@
   },
   "g1ag3j": {
     "title": "16インチmacbook pro 整備済製品 14コアcpuと30コアgpuを搭載したapple m3 maxチップ スペースブラック"
-  },
-  "g1cf1j": {
-    "title": "Mac mini 整備済製品 10コアCPUと10コアGPUを搭載したApple M4チップ10Gb Ethernet"
   },
   "g1df0j": {
     "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4 チップ スターライト"
