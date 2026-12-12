@@ -1,7 +1,4 @@
 {
-  "fd2p4j": {
-    "title": "24インチimac 整備済製品 10コアcpuと10コアgpuを搭載したapple m4チップ ギガビットethernet イエロー"
-  },
   "fd2t4j": {
     "title": "24インチimac 整備済製品 10コアcpuと10コアgpuを搭載したapple m4チップ ギガビットethernet ブルー"
   },
@@ -55,7 +52,19 @@
   "fgee4j": {
     "title": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ スペースブラック"
   },
+  "fhfa4j": {
+    "title": "macbook neo 整備済製品 apple a18 pro チップ シルバー"
+  },
+  "fhfd4j": {
+    "title": "macbook neo 整備済製品 apple a18 pro チップ シトラス"
+  },
+  "fhff4j": {
+    "title": "macbook neo 整備済製品 apple a18 pro チップ インディゴ"
+  },
   "fhfh4j": "macbook neo 整備済製品 apple a18 pro チップ ブラッシュ",
+  "fhfj4j": {
+    "title": "13インチmacbook neo ブラッシュ"
+  },
   "fwuc3j": {
     "title": "24インチiMac 整備済製品 8コアCPUと8コアGPUを搭載したApple M4チップ シルバー"
   },
@@ -121,6 +130,12 @@
   },
   "g1ag3j": {
     "title": "16インチmacbook pro 整備済製品 14コアcpuと30コアgpuを搭載したapple m3 maxチップ スペースブラック"
+  },
+  "g1cw0j": {
+    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ スターライト"
+  },
+  "g1cy0j": {
+    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ ミッドナイト"
   },
   "g1df0j": {
     "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4 チップ スターライト"
@@ -266,12 +281,6 @@
     "mem": "48GB",
     "ssd": "4TB",
     "title": "14インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 Proチップ シルバー"
-  },
-  "g1mlaj": {
-    "title": "14インチMacBook Pro 整備済製品 15コアCPUと16コアGPUを搭載したApple M5 Proチップ スペースブラック"
-  },
-  "g1mlcj": {
-    "title": "14インチMacBook Pro 整備済製品 15コアCPUと16コアGPUを搭載したApple M5 Proチップ スペースブラック"
   },
   "g1mv0j": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ シルバー",
   "g1mw0j": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ シルバー",
