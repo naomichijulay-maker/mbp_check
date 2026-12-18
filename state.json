@@ -36,7 +36,28 @@
   "fgee4j": {
     "title": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ スペースブラック"
   },
+  "fhfa4j": {
+    "title": "macbook neo 整備済製品 apple a18 pro チップ シルバー"
+  },
+  "fhfc4j": {
+    "title": "macbook neo 整備済製品 apple a18 pro チップ touch id シルバー"
+  },
+  "fhfd4j": {
+    "title": "macbook neo 整備済製品 apple a18 pro チップ シトラス"
+  },
+  "fhfe4j": {
+    "title": "macbook neo 整備済製品 apple a18 pro チップ touch id シトラス"
+  },
+  "fhff4j": {
+    "title": "macbook neo 整備済製品 apple a18 pro チップ インディゴ"
+  },
+  "fhfg4j": {
+    "title": "macbook neo 整備済製品 apple a18 pro チップ touch id インディゴ"
+  },
   "fhfh4j": "macbook neo 整備済製品 apple a18 pro チップ ブラッシュ",
+  "fhfj4j": {
+    "title": "13インチmacbook neo ブラッシュ"
+  },
   "fu9e3j": {
     "title": "Mac mini 整備済製品 10コアCPUと10コアGPUを搭載したApple M4チップギガビットEthernet"
   },
@@ -63,13 +84,9 @@
     "title": "24インチimac 整備済製品 10コアcpuと10コアgpuを搭載したapple m4チップ ギガビットethernet ブルー"
   },
   "fwv43j": "24インチimac 整備済製品 10コアcpuと10コアgpuを搭載したapple m4チップ ギガビットethernet ピンク",
-  "fx2t3j": "16インチMacBook Pro 整備済製品 14コアCPUと20コアGPUを搭載したApple M4 Proチップ シルバー",
   "fx2u3j": "16インチMacBook Pro 整備済製品 14コアCPUと20コアGPUを搭載したApple M4 Proチップ シルバー",
   "fx2v3j": "16インチMacBook Pro 整備済製品 14コアCPUと32コアGPUを搭載したApple M4 Maxチップ シルバー",
   "fx2w3j": "16インチMacBook Pro 整備済製品 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ シルバー",
-  "fx2x3j": {
-    "title": "16インチMacBook Pro 整備済製品 14コアCPUと20コアGPUを搭載したApple M4 Proチップ スペースブラック"
-  },
   "fx2y3j": "16インチMacBook Pro 整備済製品 14コアCPUと20コアGPUを搭載したApple M4 Proチップ スペースブラック",
   "fx303j": "16インチMacBook Pro 整備済製品 14コアCPUと32コアGPUを搭載したApple M4 Maxチップ スペースブラック",
   "fx313j": "16インチMacBook Pro 整備済製品 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ スペースブラック",
@@ -245,6 +262,9 @@
   "g1myej": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ シルバー",
   "g1mygj": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ シルバー",
   "g1mz0j": {
+    "title": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ スペースブラック"
+  },
+  "g1n00j": {
     "title": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ スペースブラック"
   },
   "g1n04j": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 Proチップ スペースブラック",
