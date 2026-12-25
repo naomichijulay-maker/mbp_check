@@ -1,15 +1,9 @@
 {
-  "fcr24j": {
-    "title": "24インチimac 整備済製品 10コアcpuと10コアgpuを搭載したapple m4チップ ギガビットethernet シルバー"
-  },
   "fd2t4j": {
     "title": "24インチimac 整備済製品 10コアcpuと10コアgpuを搭載したapple m4チップ ギガビットethernet ブルー"
   },
   "fd2u4j": {
     "title": "24インチimac 整備済製品 10コアcpuと10コアgpuを搭載したapple m4チップ ギガビットethernet ピンク"
-  },
-  "fd2w4j": {
-    "title": "24インチimac 整備済製品 10コアcpuと10コアgpuを搭載したapple m4チップ ギガビットethernet オレンジ"
   },
   "fde54j": "14インチMacBook Pro 整備済製品 10コアCPUと10コアGPUを搭載したApple M5チップ シルバー",
   "ffel4j": {
@@ -76,9 +70,6 @@
     "title": "macbook neo 整備済製品 apple a18 pro チップ インディゴ"
   },
   "fhfh4j": "macbook neo 整備済製品 apple a18 pro チップ ブラッシュ",
-  "fhfj4j": {
-    "title": "13インチmacbook neo ブラッシュ"
-  },
   "fwuc3j": {
     "title": "24インチiMac 整備済製品 8コアCPUと8コアGPUを搭載したApple M4チップ シルバー"
   },
@@ -257,9 +248,6 @@
     "title": "14インチMacBook Pro 整備済製品 15コアCPUと16コアGPUを搭載したApple M5 Proチップ スペースブラック"
   },
   "g1mv0j": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ シルバー",
-  "g1mw0j": {
-    "title": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ シルバー"
-  },
   "g1mw6j": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ シルバー",
   "g1my5j": {
     "title": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 MaxチップNano textureディスプレイ シルバー"
@@ -271,7 +259,6 @@
   "g1myaj": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ シルバー",
   "g1mydj": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ シルバー",
   "g1myej": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ シルバー",
-  "g1mygj": "16インチMacBook Pro 整備済製品 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ シルバー",
   "g1mz0j": {
     "title": "16インチMacBook Pro 整備済製品 18コアCPUと20コアGPUを搭載したApple M5 ProチップNano textureディスプレイ スペースブラック"
   },
